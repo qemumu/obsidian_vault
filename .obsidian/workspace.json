@@ -1,0 +1,241 @@
+{
+  "main": {
+    "id": "19f204723242b3dd",
+    "type": "split",
+    "children": [
+      {
+        "id": "c2ca25bde20b4f78",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fbaf01d5ad0320fe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Welcome.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Welcome"
+            }
+          },
+          {
+            "id": "bef95b4526b70ce1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "書籍執筆/睡眠の神経生理学と病態生理学.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "睡眠の神経生理学と病態生理学"
+            }
+          },
+          {
+            "id": "d1d29145452ddbd4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "書籍執筆/睡眠の神経生理学と病態生理学.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "睡眠の神経生理学と病態生理学"
+            }
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "ea4d27c29f756e86",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "45cb49f2120a9129",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "グラフビュー"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5f75fcfa30238f53",
+    "type": "split",
+    "children": [
+      {
+        "id": "68110d3a4a8b648e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6828a01d72b75ffe",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "cbdec4c584f5db15",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#睡眠の神経生理学と病態生理学",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "7d0b1f348b3b3679",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "c70f943a2f340415",
+    "type": "split",
+    "children": [
+      {
+        "id": "6bd2fc814b3c3c63",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cd01ade3ed0af7c3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "書籍執筆/睡眠の神経生理学と病態生理学.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "睡眠の神経生理学と病態生理学へのバックリンク"
+            }
+          },
+          {
+            "id": "cba5da2ef58cc14b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "書籍執筆/睡眠の神経生理学と病態生理学.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "睡眠の神経生理学と病態生理学からのアウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "d4a3e063f905db4c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "e939a4ee0fdf3239",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "すべてのプロパティ"
+            }
+          },
+          {
+            "id": "95d20c6a079438cb",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "書籍執筆/睡眠の神経生理学と病態生理学.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "睡眠の神経生理学と病態生理学のアウトライン"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "cbdec4c584f5db15",
+  "lastOpenFiles": [
+    "無題のファイル 1.md",
+    "書籍執筆/睡眠の神経生理学と病態生理学.md",
+    "Welcome.md",
+    "書籍執筆",
+    "論文など",
+    "研究課題"
+  ]
+}
